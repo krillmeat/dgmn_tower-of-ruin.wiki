@@ -1,11 +1,10 @@
-# GAME
 If this System Class is a Digital Representation of a Physical System, imagine that the Game Class is a Game Cartridge.  
 The Game Class handles everything pertaining to the game "Digimon - Tower of Ruin". If it's specific to the game itself, it lives under this Class.
 
-## PROPS
+## Props
 `systemAH` - Action Handler for the System
 
-## EXPORTED METHODS
+## Exported Methods
 These Methods are accessible to any other Class that uses the **Game Action Handler**
 
 
