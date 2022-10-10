@@ -1,10 +1,9 @@
-# SYSTEM
 Think of the System Class as a Physical, Hand-held Video Game System. It has a screen, handles memory, receives inputs, etc.
 
-## PROPS
+## Props
 _The System Class has no Props, as it is the Parent class, and isn't very configurable_
 
-## EXPORTED METHODS
+## Exported Methods
 These Methods are accessible to any other Class that uses the **System Action Handler**
 
 
