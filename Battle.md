@@ -4,7 +4,7 @@ The most important (and most complex) part of the **Game**. Made up of lots of m
 The **DigiBeetle** Menu pops up as soon as a **Battle** starts and includes the following:
 - **DGMN** - Goes to the **DGMN** Menu and skips any **DigiBeetle** action
 - **Cannon** - Opens the Item Menu to select an Item to be used
-- **Run** - Escape from a Battle (see the [Run Subsection](#) for more info on how escape works)
+- **Run** - Escape from a Battle (see the [Run Subsection](https://github.com/krillmeat/dgmn_tower-of-ruin/wiki/Battle#cannon-canvas) for more info on how escape works)
 
 ### Cannon
 The Cannon is the most important part of the **DigiBeetle** in Battle. It is similar to an Item Menu from other RPGs. It allows you to choose an Item from your DigiBeetle's Tool Box and use it.
