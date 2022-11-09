@@ -22,3 +22,6 @@ After a Cannon option has been chosen, the **DGMN** menu is launched, with the f
 - **Attack** - Opens the Attack List
 - **Defend** - Skips the DGMN's turn and reduces Damage during the next turn in half
 - **Stats** - Launches the Stats Menu for your DGMN
+
+### Attack
+If the Battle is the most complex part of the Game, the Attack is the most complex part of the Battle. So much goes into this that it should probably have its own page, so I might move this later.
