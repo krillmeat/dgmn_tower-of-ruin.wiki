@@ -15,7 +15,7 @@ Similar to the Attack Manager, the Cannon Manager handles what happens after you
 Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item.
 
 ## DGMN
-After a Cannon option has been chosen, the *DGMN* menu is launched, with the following options:
+After a Cannon option has been chosen, the **DGMN** menu is launched, with the following options:
 - **Attack** - Opens the Attack List
 - **Defend** - Skips the DGMN's turn and reduces Damage during the next turn in half
 - **Stats** - Launches the Stats Menu for your DGMN
