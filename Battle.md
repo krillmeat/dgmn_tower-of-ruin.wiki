@@ -11,4 +11,4 @@ The Cannon is the most important part of the **DigiBeetle** in Battle. It is sim
 
 #### Cannon Manager
 #### Cannon Canvas
-Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item
+Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item.
