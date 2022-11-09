@@ -9,6 +9,7 @@ The **DigiBeetle** Menu pops up as soon as a **Battle** starts and includes the 
 ### CANNON
 The Cannon is the most important part of the **DigiBeetle** in Battle. It is similar to an Item Menu from other RPGs. It allows you to choose an Item from your DigiBeetle's Tool Box and use it.
 
-#### Cannon Manager
-#### Cannon Canvas
+#### CANNON MANAGER
+Similar to the Attack Manager, the Cannon Manager handles what happens after you select an Item and a Target. Much simpler than the Attack Manager, but handles the effect tree, to call the correct methods to heal, deal damage, boost stat, etc. It also handles running the animation and writing the messaging for the Cannon shot.
+#### CANNON CANVAS
 Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item.
