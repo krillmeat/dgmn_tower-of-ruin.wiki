@@ -14,6 +14,9 @@ Similar to the Attack Manager, the Cannon Manager handles what happens after you
 #### Cannon Canvas
 Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item.
 
+### Run
+Attempts to Escape the Battle. If this fails, you lose you DigiBeetle action, but you do not lose your DGMN Action. Running is based on the Tires on your DigiBeetle, compared against the sum of the enemy party's Stages. 
+
 ## DGMN
 After a Cannon option has been chosen, the **DGMN** menu is launched, with the following options:
 - **Attack** - Opens the Attack List
