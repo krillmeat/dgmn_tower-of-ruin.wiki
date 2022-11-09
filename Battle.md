@@ -13,3 +13,9 @@ The Cannon is the most important part of the **DigiBeetle** in Battle. It is sim
 Similar to the Attack Manager, the Cannon Manager handles what happens after you select an Item and a Target. Much simpler than the Attack Manager, but handles the effect tree, to call the correct methods to heal, deal damage, boost stat, etc. It also handles running the animation and writing the messaging for the Cannon shot.
 #### Cannon Canvas
 Strictly used for Animating the Cannon's Effect (ie, healing sparkles, damage effects), does not handle the messaging printed when using an Item.
+
+## DGMN
+After a Cannon option has been chosen, the *DGMN* menu is launched, with the following options:
+- **Attack** - Opens the Attack List
+- **Defend** - Skips the DGMN's turn and reduces Damage during the next turn in half
+- **Stats** - Launches the Stats Menu for your DGMN
